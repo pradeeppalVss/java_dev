@@ -1,0 +1,10 @@
+1. is there any harm while declaring method or any kind of thing as static ?
+2. PLease explain the difference between runtime and compile time ?
+3. Static vs instance method? WHy there is a need of both them ?
+4. Can u please guide how data/value and object store in memory 
+5. is object follows as pass by reference?
+6. is there memory or data store through code maintain by jvm or physical memory ?
+7. Method declaration vs definition ?
+8. Can u explain about method chaining in details like how it gets executed ?
+9. what is Covariant return types and Method dispatch and method Signature?
+10. what is Advanced dispatch concepts ?
